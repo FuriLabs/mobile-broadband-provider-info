@@ -5043,15 +5043,9 @@ conceived.
 				<password></password>
 			</apn>
 			<apn value="mmsfree">
-				<plan type="postpaid"/>
-				<usage type="mms"/>
-				<name>Free-Mobile</name>
-			</apn>
-			<apn value="mmsfree">
 				<usage type="mms"/>
 				<name>MMS Free</name>
 				<mmsc>http://mms.free.fr</mmsc>
-				<mmsproxy>10.0.0.10:8080</mmsproxy>
 			</apn>
 		</gsm>
 	</provider>
