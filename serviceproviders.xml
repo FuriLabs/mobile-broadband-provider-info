@@ -7865,6 +7865,18 @@ conceived.
 			<dns>210.141.112.163</dns>
 		</cdma>
 	</provider>
+	<provider>
+		<name>KDDI</name>
+		<gsm>
+			<network-id mcc="440" mnc="51"/>
+			<apn value="au.au-net.ne.jp">
+				<usage type="internet"/>
+				<name>KDDI</name>
+				<username>user@au.au-net.ne.jp</username>
+				<password>au</password>
+			</apn>
+		</gsm>
+	</provider>
 	<provider primary="true">
 		<name>楽天モバイル</name>
 		<gsm>
